@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Unterrichtseinheit – Im Meer schwimmen Krokodile</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.5; }
+h1, h2, h3 { color: #003366; }
+summary { cursor: pointer; font-weight: bold; margin-top: 10px; }
+.accordion { border: 1px solid #ccc; padding: 10px; margin-bottom: 20px; border-radius: 6px; }
+.level { margin-left: 20px; }
+.tab { display: none; }
+.tab-label { display: inline-block; padding: 10px 20px; background: #eee; margin-right: 4px; cursor: pointer; border-radius: 4px 4px 0 0; }
+.tab:checked + .tab-label { background: #003366; color: white; }
+.tab-content { border: 1px solid #003366; padding: 20px; display: none; border-radius: 0 4px 4px 4px; }
+.tab:checked + .tab-label + .tab-content { display: block; }
+blockquote { font-style: italic; margin-left: 20px; color: #555; }
+.task { background: #f4f8ff; padding: 10px; border-left: 4px solid #003366; margin: 10px 0; }
+</style>
+</head>
+
+<body>
+
+<h1>Unterrichtseinheit: <em>Im Meer schwimmen Krokodile</em> – Fabio Geda</h1>
+<h2>Klasse 6 – 5–6 Wochen – ca. 12–14 Doppelstunden</h2>
+
+<p>Diese Einheit kombiniert literarisches Lernen, Sprachbildung, Persönlichkeitsentwicklung und historische/politische Bildung.  
+Die Differenzierung folgt drei verbindlichen Niveaus:</p>
+
+<ul>
+<li><strong>Förderniveau (DaZ / sprachsensibel)</strong></li>
+<li><strong>Basisniveau</strong></li>
+<li><strong>Erweiterung</strong> (leistungsstarke Schüler*innen)</li>
+</ul>
+
+<hr>
+
+<h2>0. Didaktische Rahmung</h2>
+<div class="accordion">
+<details open>
+<summary>Heterogenität & Binnendifferenzierung</summary>
+<p>Die Unterrichtseinheit orientiert sich an zentralen Befunden zu heterogenen Lerngruppen  
+(vgl. Köker/Romahn/Textor, <em>Herausforderung Heterogenität</em> :contentReference[oaicite:0]{index=0}):  
+</p>
+<ul>
+<li>Mehrperspektivische Aufgabenstellungen ermöglichen Lernzugänge auf verschiedenen Niveaus.</li>
+<li>Inhalt vor Struktur: Komplexes Erzählen wird gestützt durch sprachliche Scaffolds.</li>
+<li>Individuelle Zugänge der Schüler*innen werden als Ressource genutzt.</li>
+<li>Starke Lernende erhalten offene Problemstellungen, schwächere erhalten klare Strukturen.</li>
+</ul>
+</details>
+</div>
+
+<hr>
+
+<h2>1. Stunde: Einstieg – Migration, Flucht, Identität</h2>
+
+<div class="accordion">
+<details>
+<summary>Einstieg (15 Min)</summary>
+<p>Bildimpulse (Grenzen, Pässe, Afghanistan, Landkarte).  
+Kurze Stillarbeit: „Was bedeutet für mich Heimat?“ + Mini-Austausch.</p>
+</details>
+
+<details>
+<summary>Arbeitsphase mit Niveaudifferenzierung</summary>
+
+<h3>Förderniveau (DaZ)</h3>
+<div class="level">
+<ul>
+<li>Glossar: Heimat – Flucht – Grenze – Angst – Mut</li>
+<li>Satzstarter: „Für mich ist Heimat…“ / „Auf einer Reise kann…“</li>
+<li>Einfacher Text zu Afghanistan (Niveau A2).</li>
+</ul>
+</div>
+
+<h3>Basisniveau</h3>
+<div class="level">
+<ul>
+<li>Cluster: „Heimat“ – „Unterwegs sein“ – „Freiheit“</li>
+<li>Einordnung des Buches in Genre: autobiografischer Roman.</li>
+</ul>
+</div>
+
+<h3>Erweiterung</h3>
+<div class="level">
+<ul>
+<li>Diskussion: Unterschied Flucht – Migration – Vertreibung.</li>
+<li>Hypothese formulieren: „Was könnte Enaiat auf seiner Reise erwarten?“</li>
+</ul>
+</div>
+
+</details>
+
+<details>
+<summary>Hausaufgabe</summary>
+<p>Eine Frage formulieren, die ihr dem Autor stellen würdet.</p>
+</details>
+</div>
+
+<hr>
+
+<h2>2.–3. Stunde: Kapitel 1 – Afghanistan & Verlust der Mutter</h2>
+
+<blockquote>„Drei Dinge darfst du niemals im Leben tun, Enaiat jan…“</blockquote>
+
+<div class="accordion">
+
+<details>
+<summary>Inhaltserarbeitung</summary>
+<ul>
+<li>Erzählperspektive: Enaiat berichtet rückblickend.</li>
+<li>Konflikt: Schutz, Gefahr, Regeln der Mutter.</li>
+<li>Zentrale Frage: Warum lässt die Mutter ihn zurück?</li>
+</ul>
+</details>
+
+<details>
+<summary>Differenzierung</summary>
+
+<h3>Förderniveau (DaZ)</h3>
+<div class="level">
+<ul>
+<li>Lückentext zu Kapitel 1</li>
+<li>Bildsequenz ordnen (Mutter – Reise – Quetta)</li>
+<li>Wortschatzarbeit (Mutter, Angst, Nacht, Reise)</li>
+</ul>
+</div>
+
+<h3>Basisniveau</h3>
+<div class="level">
+<ul>
+<li>Personenkarte zu Enaiat</li>
+<li>Textstellen finden: „Was weiß man über die Mutter?“</li>
+<li>Arbeitsauftrag: Erstelle eine Zeitleiste der ersten Reiseetappen.</li>
+</ul>
+</div>
+
+<h3>Erweiterung</h3>
+<div class="level">
+<ul>
+<li>Analyse der moralischen Dilemmata.</li>
+<li>Interpretation des Zitats – Bedeutung der drei Verbote.</li>
+<li>Schreiben: Innere Monologe von Mutter oder Enaiat.</li>
+</ul>
+</div>
+
+</details>
+
+</div>
+
+<hr>
+
+<h2>4.–5. Stunde: Pakistan – Quetta, Arbeit, Ausbeutung</h2>
+
+<blockquote>„Quetta ist der Obstgarten Pakistans.“</blockquote>
+
+<div class="accordion">
+<details>
+<summary>Inhaltliche Leitfragen</summary>
+<ul>
+<li>Wie überlebt ein Kind allein?</li>
+<li>Welche Rollen spielen Schlepper?</li>
+<li>Empathie: Wie würde ich mich fühlen?</li>
+</ul>
+</details>
+
+<details>
+<summary>Differenzierung</summary>
+
+<h3>Förderniveau</h3>
+<div class="level">
+<ul>
+<li>Cartoon nacherzählen</li>
+<li>Arbeitsblatt mit Bildern: „Das ist Enaiats Alltag.“</li>
+<li>Satzstarter: „Er arbeitet…“, „Er schläft…“, „Er fühlt…“</li>
+</ul>
+</div>
+
+<h3>Basisniveau</h3>
+<div class="level">
+<ul>
+<li>Tabelle: Chancen – Gefahren</li>
+<li>Figurenbeziehungen (Onkel Rahim, Schlepper)</li>
+</ul>
+</div>
+
+<h3>Erweiterung</h3>
+<div class="level">
+<ul>
+<li>Vergleich mit heutiger Kinderarbeit (Rechercheauftrag)</li>
+<li>Ethik-Diskussion: „Was schulden Erwachsene Kindern?“</li>
+</ul>
+</div>
+
+</details>
+</div>
+
+<hr>
+
+<h2>6.–7. Stunde: Iran – Untergrund, Arbeit, Zusammenhalt</h2>
+
+<div class="accordion">
+
+<details>
+<summary>Zentrale Themen</summary>
+<ul>
+<li>Illegalität und Unsichtbarkeit</li>
+<li>Freundschaft und Solidarität (Sadiq, Karim…)</li>
+<li>Erzählhaltung: knappe, sachliche Sprache</li>
+</ul>
+</details>
+
+<details>
+<summary>Differenzierung</summary>
+
+<h3>Förderniveau</h3>
+<div class="level">
+<ul>
+<li>Piktogramme ordnen („Arbeit“, „Gefahr“, „Freundschaft“)</li>
+<li>Einfacher Nacherzähl-Text</li>
+</ul>
+</div>
+
+<h3>Basisniveau</h3>
+<div class="level">
+<ul>
+<li>Charakterisierung in Stichpunkten</li>
+<li>Stellen finden: Was sagt das Buch über Mut?</li>
+</ul>
+</div>
+
+<h3>Erweiterung</h3>
+<div class="level">
+<ul>
+<li>Analyse: Wie zeigt der Autor Gewalt, ohne sie auszuschreiben?</li>
+<li>Kurzaufsatz: Warum bleibt Enaiat moralisch integer?</li>
+</ul>
+</div>
+
+</details>
+</div>
+
+<hr>
+
+<h2>8.–9. Stunde: Türkei – Todesgefahr, Bergüberquerung, Bootsflucht</h2>
+
+<blockquote>„Ich hatte noch nie so viele Sterne gesehen.“</blockquote>
+
+<div class="accordion">
+<details>
+<summary>Inhaltlicher Fokus</summary>
+<ul>
+<li>Bergüberquerung: physische und psychische Belastung</li>
+<li>„Krokodile“ als Metapher – Angst und Todesnähe</li>
+</ul>
+</details>
+
+<details>
+<summary>Differenzierung</summary>
+
+<h3>Förderniveau</h3>
+<div class="level">
+<ul>
+<li>Audio-Unterstützung (Vorlesen einzelner Stellen)</li>
+<li>Gefühlskarten zuordnen (Hunger, Angst, Mut, Hoffnung)</li>
+</ul>
+</div>
+
+<h3>Basisniveau</h3>
+<div class="level">
+<ul>
+<li>Bild-Text-Zuordnung (Berge, Schnee, Boot)</li>
+<li>Nacherzählung: Drei Sätze pro Station</li>
+</ul>
+</div>
+
+<h3>Erweiterung</h3>
+<div class="level">
+<ul>
+<li>Metaphernanalyse: Warum „Krokodile“?</li>
+<li>Essay: Risiko vs. Hoffnung – Was treibt Menschen nach Europa?</li>
+</ul>
+</div>
+</details>
+</div>
+
+<hr>
+
+<h2>10.–11. Stunde: Italien – Ankommen, Identität, Schule</h2>
+
+<div class="accordion">
+
+<details>
+<summary>Inhaltliche Schwerpunkte</summary>
+<ul>
+<li>Aufenthaltsstatus</li>
+<li>Sprache als Schlüssel zu Teilhabe</li>
+<li>Solidarität vs. Abschiebung</li>
+</ul>
+</details>
+
+<details>
+<summary>Differenzierung</summary>
+
+<h3>Förderniveau</h3>
+<div class="level">
+<ul>
+<li>Einfacher Dialog: „Enaiat in der Schule“</li>
+<li>Rollenspiel mit klaren Satzstartern</li>
+</ul>
+</div>
+
+<h3>Basisniveau</h3>
+<div class="level">
+<ul>
+<li>Vergleich: Schule in Italien vs. Afghanistan</li>
+<li>Arbeitsblatt: „So verändert sich Enaiat“</li>
+</ul>
+</div>
+
+<h3>Erweiterung</h3>
+<div class="level">
+<ul>
+<li>Analyse: Rolle der Bürokratie in Flüchtlingsbiografien</li>
+<li>Erörtern: Was bedeutet „Heimat“ am Ende des Buches?</li>
+</ul>
+</div>
+
+</details>
+
+</div>
+
+<hr>
+
+<h2>12.–14. Stunde: Abschlussprojekt & Präsentationen</h2>
+
+<div class="accordion">
+<details>
+<summary>Projektmöglichkeiten (wahlweise differenziert)</summary>
+<ul>
+<li>Buchtrailer (App: iMovie, CapCut)</li>
+<li>Podcast „Enaiats Reise in 5 Minuten“</li>
+<li>Comic zur Bergüberquerung</li>
+<li>Interview mit einer Figur (kreativ/inszeniert)</li>
+<li>Infoposter „Fluchtwege nach Europa“</li>
+</ul>
+</details>
+
+<details>
+<summary>Reflexion</summary>
+<p>Schriftlich:</p>
+<ul>
+<li>Was hat mich überrascht?</li>
+<li>Welche Stelle hat mich besonders berührt?</li>
+<li>Was nehme ich für mein Leben mit?</li>
+</ul>
+</details>
+
+<details>
+<summary>Leistungsbewertung</summary>
+<ul>
+<li>Mitarbeit & Arbeitsprodukte</li>
+<li>Portfolio (3 Aufgaben + Reflexion)</li>
+<li>Kreativprodukt</li>
+<li>Kurztest optional (Inhalt / Figuren / Zitate)</li>
+</ul>
+</details>
+</div>
+
+<hr>
+
+<h2>Downloadbare Materialien (für dich zum Ergänzen)</h2>
+
+<ul>
+<li>Lückentexte</li>
+<li>Glossar (DaZ)</li>
+<li>Bildersequenzen</li>
+<li>Kartenmaterial Afghanistan–Iran–Türkei–Italien</li>
+<li>Bewertungsraster für Präsentationen</li>
+</ul>
+
+<hr>
+
+</body>
+</html>
